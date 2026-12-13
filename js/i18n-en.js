@@ -46,7 +46,7 @@ window.I18N_EN = {
   "about.doc.label": "Doctorate · 2019",
   "about.doc.t": "Doctor of Communication Science (Doktor Ilmu Komunikasi)",
   "about.doc.org": "Faculty of Communication Sciences (FIKOM), Universitas Padjadjaran, Bandung",
-  "about.p2": "Her career grew at STIK-P Medan, where she led the Public Relations programme (2001–2008) and served as Vice Chair for Academic Affairs (2008–2014). At UMA she was Vice Dean for Education, Research and Community Service from 2021 to 2023. Her training spans communication and social anthropology, with a doctorate from Universitas Padjadjaran.",
+  "about.p2": "Her career grew at STIK-P Medan, where she led the Public Relations programme (2001–2008) and served as Vice Chair for Academic Affairs (2008–2014). At UMA she was Vice Dean for Education, Research and Community Service from 2021 to 2023. Her training spans communication and social anthropology.",
   "about.p3": "Much of her research uses qualitative approaches such as phenomenology to study communication in healthcare: how patients experience digital health services, the stigma faced by people living with HIV, and telemedicine literacy. She also writes on public relations, marketing communication and social media, and is active in community service.",
 
   "exp.kicker": "Research focus",
@@ -67,7 +67,7 @@ window.I18N_EN = {
 
   "edu.kicker": "Background",
   "edu.title": "Education &amp; Certification",
-  "edu.d1.t": "Doctorate (Dr.)",
+  "edu.d1.t": "Doctor of Communication Science (Dr.)",
   "edu.d1.org": "Faculty of Communication Sciences (FIKOM), Universitas Padjadjaran, Bandung",
   "edu.d2.t": "Master of Science (M.Si.) in Social Anthropology",
   "edu.d3.t": "Bachelor’s degree (S1) in Communication Science, Public Relations concentration",
@@ -101,7 +101,7 @@ window.I18N_EN = {
 
   "pub.kicker": "Research",
   "pub.title": "Selected Publications",
-  "pub.intro": "A selection of her work. Full lists are on Garuda, ORCID and Scopus under the name Nadra Ideyani Vita.",
+  "pub.intro": "A selection of her work. Full lists are on Garuda, ORCID and Scopus.",
   "pub.nodate": "n.d.",
   "pub.read": "Read the article",
   "pub.scopus": "View on Scopus",
