@@ -84,6 +84,7 @@ window.I18N_EN = {
   "work.uma.r1": "Permanent Lecturer, Communication Science Programme",
   "work.uma.r2": "Academic rank: Lektor Kepala, equivalent to Associate Professor (III/d)",
   "work.uma.r3": "Vice Dean I for Education, Research and Community Service",
+  "work.stikp.alma": "Alma mater",
   "work.stikp.r1": "Vice Chair I for Academic Affairs",
   "work.stikp.r2": "Head of the Public Relations Programme",
   "work.stikp.r3": "Head of Technical Unit (UPT) / Assistant to Vice Chair I",

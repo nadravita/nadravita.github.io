@@ -17,6 +17,17 @@
   --navy-deep: #141b2e;
   --line: rgba(90, 58, 30, 0.16);
 
+  /* Institution accents (Option A, wiki/decision-institution-colors.md).
+     Blue = the present, Universitas Medan Area. Orange = roots, STIK-P Medan.
+     Orange is never used for normal-size text on light backgrounds (about 3:1);
+     only for lines, markers, large text, or text on navy. */
+  --uma-blue: #0500e0;          /* 9.4:1 on --paper, 10.1:1 white on it */
+  --uma-blue-dark: #0400a8;     /* hover; 12.4:1 on --paper, 13.4:1 white on it */
+  --uma-blue-tint: rgba(5, 0, 224, 0.08);  /* pale wash for hover backgrounds */
+  --uma-blue-line: rgba(5, 0, 224, 0.28);  /* soft blue rule */
+  --stikp-orange: #f45d24;      /* markers and lines; 4.6:1 as text on --ink */
+  --stikp-orange-tint: rgba(244, 93, 36, 0.12);
+
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
@@ -42,8 +53,8 @@ body {
   text-rendering: optimizeLegibility;
 }
 img { max-width: 100%; height: auto; display: block; }
-a { color: var(--ochre-text); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
-a:hover { color: var(--brown); }
+a { color: var(--uma-blue); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--uma-blue-dark); }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.2; margin: 0 0 0.5em; color: var(--ink); font-optical-sizing: auto; }
 h2 { font-size: clamp(1.9rem, 1.4rem + 2vw, 2.75rem); letter-spacing: -0.01em; }
 h3 { font-size: 1.2rem; }
@@ -51,7 +62,7 @@ p { margin: 0 0 1em; }
 ul, ol { margin: 0; padding: 0; }
 cite { font-style: normal; }
 address { font-style: normal; }
-:focus-visible { outline: 3px solid var(--ochre); outline-offset: 3px; border-radius: 4px; }
+:focus-visible { outline: 3px solid var(--uma-blue); outline-offset: 3px; border-radius: 4px; }
 main:focus { outline: none; }
 
 .container { width: min(100% - 2.5rem, var(--container)); margin-inline: auto; }
@@ -71,7 +82,7 @@ main:focus { outline: none; }
   font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--ochre-text); margin-bottom: 0.75rem;
 }
-.kicker::before { content: ""; width: 28px; height: 2px; background: var(--ochre); }
+.kicker::before { content: ""; width: 28px; height: 2px; background: var(--stikp-orange); }
 .kicker-light { color: var(--gold-light); }
 .kicker-light::before { background: var(--gold-light); }
 
@@ -82,8 +93,8 @@ main:focus { outline: none; }
   font-weight: 600; font-size: 1rem; text-decoration: none; line-height: 1.2;
   border: 1.5px solid transparent; transition: background-color .2s, color .2s, border-color .2s, transform .2s;
 }
-.btn-primary { background: var(--ink); color: #fff; }
-.btn-primary:hover { background: var(--brown); color: #fff; }
+.btn-primary { background: var(--uma-blue); color: #fff; }
+.btn-primary:hover { background: var(--uma-blue-dark); color: #fff; }
 .btn-ghost { border-color: var(--brown); color: var(--brown); background: transparent; }
 .btn-ghost:hover { background: var(--brown); color: var(--paper); }
 
@@ -95,6 +106,11 @@ main:focus { outline: none; }
   -webkit-backdrop-filter: saturate(1.2) blur(10px);
   border-bottom: 1px solid transparent;
   transition: border-color .25s, box-shadow .25s;
+}
+/* Thin institution strip: UMA blue and STIK-P orange at 3:1 */
+.site-header::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; z-index: 1; pointer-events: none;
+  background: linear-gradient(90deg, var(--uma-blue) 0 75%, var(--stikp-orange) 75% 100%);
 }
 .site-header.scrolled { border-bottom-color: var(--line); box-shadow: 0 4px 18px rgba(28, 37, 65, 0.06); }
 .header-inner { display: flex; align-items: center; gap: 1rem; min-height: var(--header-h); }
@@ -115,8 +131,8 @@ main:focus { outline: none; }
   display: block; padding: 0.5rem 0.7rem; border-radius: 8px;
   color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 500;
 }
-.nav-list a:hover { background: var(--paper-2); color: var(--ink); }
-.nav-list a[aria-current="true"] { color: var(--ochre-text); box-shadow: inset 0 -2px 0 var(--ochre); border-radius: 8px 8px 0 0; }
+.nav-list a:hover { background: var(--uma-blue-tint); color: var(--uma-blue); }
+.nav-list a[aria-current="true"] { color: var(--uma-blue); box-shadow: inset 0 -2px 0 var(--uma-blue); border-radius: 8px 8px 0 0; }
 
 .header-tools { display: flex; align-items: center; gap: 0.5rem; }
 .lang-toggle { display: inline-flex; border: 1.5px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); }
@@ -152,7 +168,7 @@ main:focus { outline: none; }
   .js .menu-open .site-nav { display: block; }
   .js .nav-list { flex-direction: column; gap: 0; max-width: var(--container); margin-inline: auto; }
   .js .nav-list a { padding: 0.85rem 0.5rem; font-size: 1.05rem; border-bottom: 1px solid var(--line); border-radius: 0; }
-  .js .nav-list a[aria-current="true"] { box-shadow: inset 3px 0 0 var(--ochre); padding-left: 0.9rem; }
+  .js .nav-list a[aria-current="true"] { box-shadow: inset 3px 0 0 var(--uma-blue); padding-left: 0.9rem; }
   /* Without JavaScript the nav simply wraps under the header */
   html:not(.js) .header-inner { flex-wrap: wrap; }
   html:not(.js) .site-nav { order: 3; width: 100%; overflow-x: auto; }
@@ -172,7 +188,7 @@ main:focus { outline: none; }
   pointer-events: none;
 }
 .hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; padding-bottom: clamp(2.5rem, 5vw, 4.5rem); }
-.eyebrow { font-weight: 600; color: var(--brown); font-size: 0.95rem; letter-spacing: 0.02em; margin-bottom: 1rem; }
+.eyebrow { font-weight: 600; color: var(--uma-blue); font-size: 0.95rem; letter-spacing: 0.02em; margin-bottom: 1rem; }
 .hero-title {
   font-size: clamp(2.2rem, 1.3rem + 3.6vw, 4rem);
   line-height: 1.06; letter-spacing: -0.02em; font-weight: 600; margin-bottom: 1.25rem;
@@ -186,6 +202,7 @@ main:focus { outline: none; }
 .hero-facts { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; border-top: 1px solid var(--line); padding-top: 1.25rem; }
 .hero-facts li { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.45; }
 .hero-facts strong { display: block; font-family: var(--font-display); font-size: 1.6rem; color: var(--ink); font-weight: 600; line-height: 1.2; }
+.hero-facts .fact-uma strong { color: var(--uma-blue); }
 
 .hero-media { margin: 0; justify-self: center; width: min(100%, 440px); }
 .arch {
@@ -250,6 +267,8 @@ main:focus { outline: none; }
   background: var(--ink); color: var(--gold-light);
   font-family: var(--font-display); font-weight: 600; font-size: 1.05rem;
 }
+/* STIK-P degree (S1 1993): orange year on navy (4.6:1) with an orange base line */
+.degree-stikp .degree-level { color: var(--stikp-orange); box-shadow: inset 0 -3px 0 var(--stikp-orange); }
 .edu-side { display: grid; gap: 1.25rem; }
 .ciqar {
   position: relative; overflow: hidden;
@@ -287,6 +306,21 @@ main:focus { outline: none; }
   background: var(--paper-2); border: 3px solid var(--ochre);
 }
 .timeline-item > * { position: relative; }
+/* UMA (present) in blue, STIK-P (roots) in orange */
+.timeline-uma::before { border-color: var(--uma-blue); background: var(--card); }
+.timeline-uma .timeline-date { color: var(--uma-blue); }
+.timeline-uma .role-list { border-left: 3px solid var(--uma-blue); }
+.timeline-stikp::before { border-color: var(--stikp-orange); background: var(--stikp-orange); box-shadow: 0 0 0 3px var(--paper-2); }
+.timeline-title { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.75rem; }
+.almamater {
+  display: inline-block; font-family: var(--font-body); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; line-height: 1.2; color: var(--brown);
+  padding: 0.3rem 0.65rem; border: 1.5px solid var(--stikp-orange); border-radius: 999px; background: var(--card);
+}
+.role-key .role-name { position: relative; padding-left: 1rem; }
+.role-key .role-name::before {
+  content: ""; position: absolute; left: 0; top: 0.6em; width: 8px; height: 8px; border-radius: 50%; background: var(--stikp-orange);
+}
 .timeline-item h3 { font-size: 1.4rem; margin-bottom: 0.15rem; }
 .timeline-date { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ochre-text); margin-bottom: 0.3rem; }
 .timeline-org { color: var(--brown); font-weight: 600; margin-bottom: 0.75rem; }
@@ -364,9 +398,9 @@ main:focus { outline: none; }
   padding: 1.35rem 1.25rem; text-decoration: none; color: var(--ink);
   transition: transform .25s, box-shadow .25s, border-color .25s;
 }
-.profile-card a:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--ochre); color: var(--ink); }
+.profile-card a:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--uma-blue-line); color: var(--ink); }
 .profile-name { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; display: flex; justify-content: space-between; }
-.profile-name::after { content: "\2197"; color: var(--ochre-text); font-size: 0.9em; }
+.profile-name::after { content: "\2197"; color: var(--uma-blue); font-size: 0.9em; }
 .profile-desc { color: var(--ink-soft); font-size: 0.92rem; line-height: 1.5; flex: 1; }
 .profile-id { font-size: 0.85rem; font-weight: 600; color: var(--brown); font-variant-numeric: tabular-nums; word-break: break-all; }
 
