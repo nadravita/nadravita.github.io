@@ -312,7 +312,6 @@ main:focus { outline: none; }
   flex: none; display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%;
   border: 2px solid var(--ochre); color: var(--brown); font-family: var(--font-display); font-weight: 600;
 }
-.award-stikp .award-year { border-color: var(--stikp-orange); }
 
 /* Timeline */
 .timeline { list-style: none; position: relative; display: grid; gap: 1.5rem; max-width: 900px; }
