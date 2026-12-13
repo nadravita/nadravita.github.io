@@ -7,8 +7,8 @@
  * Values may contain simple inline HTML such as <strong> or <em>.
  */
 window.I18N_EN = {
-  "meta.title": "Dr. Nadra Ideyani Vita Bangun, M.Si., CIQaR — Communication Lecturer, Universitas Medan Area",
-  "meta.description": "Dr. Nadra Ideyani Vita Bangun, M.Si., CIQaR teaches communication science at Universitas Medan Area, Indonesia. Health and therapeutic communication, qualitative research, publications, books and community service.",
+  "meta.title": "Dr. Nadra Ideyani Vita, M.Si., CIQaR: Communication Lecturer, Universitas Medan Area",
+  "meta.description": "Dr. Nadra Ideyani Vita, M.Si., CIQaR teaches communication science at Universitas Medan Area, Indonesia. Health and therapeutic communication, qualitative research, publications, books and community service.",
 
   "nav.skip": "Skip to content",
   "nav.label": "Main navigation",
@@ -27,7 +27,7 @@ window.I18N_EN = {
   "lang.en": "English",
 
   "hero.eyebrow": "Associate Professor (Lektor Kepala) · Communication Science, FISIP, Universitas Medan Area",
-  "hero.tagline": "Researching and teaching communication that puts people first — in healthcare, in the classroom and in the communities around them.",
+  "hero.tagline": "Researching and teaching communication that puts people first: in healthcare, in the classroom and in the communities around them.",
   "hero.lead": "Teaching communication science since 1996, with a focus on health and therapeutic communication and on qualitative research methods.",
   "hero.cta1": "View publications",
   "hero.cta2": "Get in touch",
@@ -35,16 +35,19 @@ window.I18N_EN = {
   "hero.fact2": "internationally certified qualitative researcher",
   "hero.fact3": "Universitas Medan Area, Medan",
 
-  "img.hero": "Dr. Nadra Ideyani Vita Bangun smiling with one hand on her chest, wearing a brown-and-gold batik blouse and a navy headscarf.",
-  "img.portrait": "Dr. Nadra Ideyani Vita Bangun standing and smiling with her hands clasped, wearing a batik blouse and a navy headscarf.",
-  "img.reading": "Dr. Nadra Ideyani Vita Bangun smiling as she reads an open book.",
-  "img.book": "Dr. Nadra Ideyani Vita Bangun smiling and holding a book.",
+  "img.hero": "Dr. Nadra Ideyani Vita smiling with one hand on her chest, wearing a brown-and-gold batik blouse and a navy headscarf.",
+  "img.portrait": "Dr. Nadra Ideyani Vita standing and smiling with her hands clasped, wearing a batik blouse and a navy headscarf.",
+  "img.reading": "Dr. Nadra Ideyani Vita smiling as she reads an open book.",
+  "img.book": "Dr. Nadra Ideyani Vita smiling and holding a book.",
 
   "about.kicker": "Profile",
   "about.title": "About",
-  "about.p1": "Dr. Nadra Ideyani Vita Bangun, M.Si., CIQaR is an associate professor (Lektor Kepala) and permanent faculty member in the Communication Science programme of the Faculty of Social and Political Sciences (FISIP) at Universitas Medan Area (UMA). She has taught communication since 1996.",
+  "about.p1": "Dr. Nadra Ideyani Vita, M.Si., CIQaR is an associate professor (Lektor Kepala) and permanent faculty member in the Communication Science programme of the Faculty of Social and Political Sciences (FISIP) at Universitas Medan Area (UMA). She has taught communication since 1996.",
+  "about.doc.label": "Doctorate · 2019",
+  "about.doc.t": "Doctor of Communication Science (Doktor Ilmu Komunikasi)",
+  "about.doc.org": "Faculty of Communication Sciences (FIKOM), Universitas Padjadjaran, Bandung",
   "about.p2": "Her career grew at STIK-P Medan, where she led the Public Relations programme (2001–2008) and served as Vice Chair for Academic Affairs (2008–2014). At UMA she was Vice Dean for Education, Research and Community Service from 2021 to 2023. Her training spans communication and social anthropology, with a doctorate from Universitas Padjadjaran.",
-  "about.p3": "Much of her research looks at communication in healthcare — how patients experience digital health services, the stigma faced by people living with HIV, telemedicine literacy — using qualitative approaches such as phenomenology. She also writes on public relations, marketing communication and social media, and is active in community service.",
+  "about.p3": "Much of her research uses qualitative approaches such as phenomenology to study communication in healthcare: how patients experience digital health services, the stigma faced by people living with HIV, and telemedicine literacy. She also writes on public relations, marketing communication and social media, and is active in community service.",
 
   "exp.kicker": "Research focus",
   "exp.title": "Areas of Expertise",
@@ -70,11 +73,12 @@ window.I18N_EN = {
   "edu.d3.t": "Bachelor’s degree (S1) in Communication Science, Public Relations concentration",
   "edu.cert.kicker": "Professional certification",
   "edu.cert.p1": "A competency certification for qualitative researchers, issued through Indonesia’s Social Researcher Certification Consortium (Konsorsium Sertifikasi Peneliti Sosial): LSP International Quantum HRM, accredited by the National Accreditation Committee (KAN), together with PT Metiri Aromata Tipa Nusantara and IQRA.",
-  "edu.cert.p2": "It attests to assessed competence in qualitative research — the approach behind most of her work.",
+  "edu.cert.p2": "It attests to assessed competence in qualitative research, the approach behind most of her work.",
   "edu.cert.y1": "First certified",
   "edu.cert.y2": "Recertified as an International Certified Qualitative Researcher (Expert)",
   "edu.award.kicker": "Award",
   "edu.award.t": "Third-Best Librarian (Pustakawan Terbaik III)",
+  "edu.award.org": "Awarded by the North Sumatra Regional Library (Perpustakaan Daerah, Perpusda), through the 728-hour librarian equivalency training (Diklat Penyetaraan Pustakawan).",
 
   "work.kicker": "Career",
   "work.title": "Professional Experience",
@@ -82,7 +86,7 @@ window.I18N_EN = {
   "work.since": "since",
   "work.uma.org": "Faculty of Social and Political Sciences (FISIP)",
   "work.uma.r1": "Permanent Lecturer, Communication Science Programme",
-  "work.uma.r2": "Academic rank: Lektor Kepala, equivalent to Associate Professor (III/d)",
+  "work.uma.r2": "Academic rank: Lektor Kepala, equivalent to Associate Professor (IV/a)",
   "work.uma.r3": "Vice Dean I for Education, Research and Community Service",
   "work.stikp.alma": "Alma mater",
   "work.stikp.r1": "Vice Chair I for Academic Affairs",
@@ -98,6 +102,7 @@ window.I18N_EN = {
   "pub.kicker": "Research",
   "pub.title": "Selected Publications",
   "pub.intro": "A selection of her work. Full lists are on Garuda, ORCID and Scopus under the name Nadra Ideyani Vita.",
+  "pub.nodate": "n.d.",
   "pub.read": "Read the article",
   "pub.scopus": "View on Scopus",
   "pub.repo": "Universitas Medan Area repository",
@@ -132,7 +137,7 @@ window.I18N_EN = {
   "teach.kicker": "For students",
   "teach.title": "Teaching &amp; Supervision",
   "teach.p1": "At Universitas Medan Area she supervised a large number of undergraduate theses in Communication Science between 2022 and 2026.",
-  "teach.p2": "Students interested in qualitative research — phenomenology, health communication or public relations — can browse the theses she supervised and her publications for reference.",
+  "teach.p2": "Students interested in qualitative research (phenomenology, health communication or public relations) can browse the theses she supervised and her publications for reference.",
   "teach.link": "Supervised theses in the UMA repository",
   "teach.courses": "Courses taught",
   "teach.c1": "Introduction to Communication Science",
@@ -151,7 +156,6 @@ window.I18N_EN = {
 
   "prof.kicker": "Research footprint",
   "prof.title": "Academic Profiles",
-  "prof.note": "A note on the name: academic indexes list her work under <strong>Nadra Ideyani Vita</strong>. Use this name when searching SINTA, Garuda, Scopus, ORCID or ResearchGate.",
   "prof.sinta": "Indonesia’s national science and technology index (Kemdiktisaintek)",
   "prof.garuda": "Garba Rujukan Digital, Indonesia’s portal for scholarly articles",
   "prof.orcid": "Persistent international researcher identifier",

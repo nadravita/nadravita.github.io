@@ -1,4 +1,4 @@
-# Website: Dr. Nadra Ideyani Vita Bangun, M.Si., CIQaR
+# Website: Dr. Nadra Ideyani Vita, M.Si., CIQaR
 
 A one-page personal academic website in plain HTML, CSS and JavaScript. There is no build step. Indonesian is the default language, and English is one click away.
 
